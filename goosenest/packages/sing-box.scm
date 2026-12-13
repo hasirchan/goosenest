@@ -8,7 +8,7 @@
 (define-public sing-box-amd64
   (package
     (name "sing-box-amd64")
-    (version "1.14.8")
+    (version "1.14.9")
     (source
      (origin
        (method url-fetch)
@@ -16,7 +16,7 @@
              "https://github.com/SagerNet/sing-box/releases/download/v"
              version "/sing-box-" version "-linux-amd64-musl.tar.gz"))
        (sha256
-        (base32 "1vnv0xrg31x7xj97x8cpkpdywbwq9r2lbwxci0wigq4ii8md1mxp"))))
+        (base32 "0wcza31nmhj36cfz0plbkir3xv9bsj3zq3gngphy11zarm6l5yy2"))))
     (build-system copy-build-system)
     (arguments
      (list #:install-plan #~'(("sing-box" "bin/sing-box"))))
@@ -34,7 +34,7 @@ Hysteria, WireGuard, and more.")
   (package
     (inherit sing-box-amd64)
     (name "sing-box-arm64")
-    (version "1.14.8")
+    (version "1.14.9")
     (source
      (origin
        (method url-fetch)
@@ -42,6 +42,6 @@ Hysteria, WireGuard, and more.")
              "https://github.com/SagerNet/sing-box/releases/download/v"
              version "/sing-box-" version "-linux-arm64-musl.tar.gz"))
        (sha256
-        (base32 "17n1ksnnkvp4bbr3wjk5i1pms7rac1n2vpc0d1hlyqg1cyr36vn4"))))
+        (base32 "01pdcsg8j2fbqaiwvgvw4plwy3f5ksfasv9jy3kmdiqdimbw533r"))))
     (supported-systems '("aarch64-linux"))
     (synopsis "Universal proxy platform (arm64 binary)")))
